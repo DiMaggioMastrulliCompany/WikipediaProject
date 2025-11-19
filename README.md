@@ -40,4 +40,4 @@ The project depends on the following Python packages (see `requirements.txt`):
 
 1. Install dependencies from `requirements.txt`
 2. Review the `demo_recommendations.ipynb` notebook for usage examples
-3. Use `recommend.py` to generate recommendations for your articles
+3. Use `recommend.py` to generate recommendations based on user articles
