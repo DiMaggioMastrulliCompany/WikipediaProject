@@ -1,0 +1,4 @@
+sample_size=400
+mean=0.027781
+median=0.019866
+std=0.033518

@@ -1,0 +1,3 @@
+total_articles	1004
+total_tokens	2285353
+vocab_size_lemmas	116843
